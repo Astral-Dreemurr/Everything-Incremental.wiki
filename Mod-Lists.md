@@ -14,9 +14,9 @@ New Game Extended Section (Extended)
 [[EI NG Extended]]<br>
 [[EI NG Extended+]]<br>
 <br>
-New Game Multiplied Section (*)
+New Game Multiplied Section (x)
 <br>
-[[EI NG*]]<br>
+[[EI NGx]]<br>
 <br>
 New Game Powered Section (^)
 <br>
