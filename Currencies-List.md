@@ -1,4 +1,4 @@
 Currencies List<br>
 List of Currencies here!<br>
 <br>
-**Normal Realm Currencies : **<br>
+**Normal Realm Currencies :**<br>
