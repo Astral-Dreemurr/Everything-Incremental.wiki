@@ -1,1 +1,25 @@
-Original Games List\n1. Grass Cutting Incremental \n2. Really Grass Cutting Incremental \n3. Distance Incremental \n4. Antimatter Dimensions \n5. AD mods (NG+++, NG++++, NG-, NG-5, NG UD' etc) \n6. Merging Legends \n7. Circle Incremental \n8. Infinite Rarities \n9. Eternal Rarities 1 \n10. Eternal Rarities 2 \n11. Incremental Mass Rewritten \n12. Synergism \n13. Prestreestuck \n14. Prestige Tree \n15. ThetaCore Incremental \n16. Check Back Mod \n17. The Milestone Tree NG+ \n18. The Plant Tree \n19. The Tree Of Life \n20. The Operator Tree \n21. Le Underrated Forest \n22. APTMWYMTNWMMTTWATIEATASIJAPM (Another Prestige Tree Mod Where You Merge Things, Now With Much More Time To Waste! Also, There Isn’t Even A Tree Anymore So It’s Just A Prestige Mod) \nAnd more and more Incremental games unknown...
+Original Games List<br>
+There are 22 main Incremental games and more unknown Incremental games I used to develop this game : 
+1. Grass Cutting Incremental<br>
+2. Really Grass Cutting Incremental<br>
+3. Distance Incremental<br>
+4. Antimatter Dimensions<br>
+5. AD mods (NG+++, NG++++, NG-, NG-5, NG UD' etc)<br>
+6. Merging Legends<br>
+7. Circle Incremental<br>
+8. Infinite Rarities<br>
+9. Eternal Rarities 1<br>
+10. Eternal Rarities 2<br>
+11. Incremental Mass Rewritten<br>
+12. Synergism<br>
+13. Prestreestuck<br>
+14. Prestige Tree<br>
+15. ThetaCore Incremental<br>
+16. Check Back Mod<br>
+17. The Milestone Tree NG+<br>
+18. The Plant Tree<br>
+19. The Tree Of Life<br>
+20. The Operator Tree<br>
+21. Le Underrated Forest<br>
+22. APTMWYMTNWMMTTWATIEATASIJAPM (Another Prestige Tree Mod Where You Merge Things, Now With Much More Time To Waste! Also, There Isn’t Even A Tree Anymore So It’s Just A Prestige Mod)<br>
+And more and more Incremental games unknown...
