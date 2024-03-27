@@ -68,6 +68,6 @@ New Game Update Section (UD)
 [[EI NG UD!]]<br>
 [[EI NG UD!!]]<br>
 <br>
-Finale Section (The versions are inside the [[EI Mod FINALTE]] list.
+Finale Section (The versions are inside the [[EI Mod FINALE]] list.)
 <br>
 [[EI Mod FINALE]]
