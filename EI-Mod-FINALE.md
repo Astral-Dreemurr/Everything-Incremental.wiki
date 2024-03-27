@@ -10,31 +10,47 @@ V0.0.1 : Formulize Update.<br>
 - The Formula!<br>
 - A-Power!<br>
 - Alpha-Power!<br>
+<br>
 V0.0.2 : Abolity Update.<br>
 - Gamma-Power!<br>
+<br>
 V0.0.3 : Sub-Formula Update.<br>
 - Sub-Formula Milestones!<br>
+<br>
 V0.1.0 : B Update.<br>
 - B-Power!<br>
+<br>
 V0.1.1.a : Spins Update.<br>
 - The Wheel!<br>
 - Spins!<br>
 - ROa, ROb, Roc!<br>
+<br>
 V0.1.1.b : Battery Update.<br>
 - Battery Challenges!<br>
 - ba1, ba2, ba3!<br>
 - bROa, bROb, bROc!<br>
+<br>
 V0.1.1.c : Brick Update.<br>
 - Bricks!<br>
 - Brick Milestones!<br>
+<br>
 V0.1.1.d : Button Update.<br>
 - Buttons!<br>
 - Button Press!<br>
 - Button Variety!<br>
+<br>
 V0.2.0 : Compression Update.<br>
 - Compression!<br>
 - Compressed Points!<br>
 - Compressed Energy!<br>
 - Omega Energy!<br>
+<br>
 V0.3.0 : C Update.<br>
-- C-Power!
+- C-Power!<br>
+<br>
+V0.3.1 : Clock Update.<br>
+- The Clock!<br>
+- Waiting Upgrades!<br>
+- Waiting Milestones!<br>
+<br>
+V0.3.2 : Clicks Update.<br>
