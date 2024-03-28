@@ -54,3 +54,34 @@ V0.3.1 : Clock Update.<br>
 - Waiting Milestones!<br>
 <br>
 V0.3.2 : Clicks Update.<br>
+- Click Levels!<br>
+- Click Prestige!<br>
+- Click Upgrades!<br>
+<br>
+V0.3.3 : Compaction Update.<br>
+- Compacted Stats!<br>
+<br>
+V0.3.4 : Cards Update.<br>
+- Cards!<br>
+- Decks!<br>
+- Card Prestige!<br>
+<br>
+V0.3.5 : Coins Update.<br>
+- Coins!<br>
+- Bronze/Silver/Gold/Diamond/Ruby Coins!<br>
+- Coin Shop!<br>
+<br>
+V0.3.6 : Charger Update.<br>
+- Charge Milestones!<br>
+- Automation!<br>
+<br>
+V0.3.7 : Collapse Update.<br>
+- Cadavers!<br>
+- Essense Upgrades!<br>
+<br>
+V0.3.8 : Circle Update.<br>
+- Circles!<br>
+- Circle Milestones!<br>
+- π!<br>
+- Circle Upgrades!<br>
+V0.3.9 : Circlet Update.<br>
