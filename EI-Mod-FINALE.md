@@ -84,4 +84,52 @@ V0.3.8 : Circle Update.<br>
 - Circle Milestones!<br>
 - π!<br>
 - Circle Upgrades!<br>
+<br>
 V0.3.9 : Circlet Update.<br>
+- Circlets!<br>
+- Circlet Milestones!<br>
+- Circlet Upgrades!<br>
+<br>
+V0.3.10 : Centralize Update.<br>
+- Central Energy!<br>
+- Central Power!<br>
+- Central Core!<br>
+<br>
+V0.4.0 : D Update.<br>
+- D-Power!<br>
+- Delta Power!<br>
+<br>
+V0.5.0 : E Update.<br>
+- E-Power!<br>
+<br>
+V0.5.1 : Epsilize Update.<br>
+- Epsilons!<br>
+<br>
+V0.6.0 : F Update.<br>
+- F-Power!<br>
+<br>
+V0.6.1 : Factorize Update.<br>
+- Factors!<br>
+<br>
+V0.6.2 : Function Update.<br>
+<br>
+V0.6.3 : Flashfy Update.<br>
+- Flash Strings!<br>
+- Flash Power!<br>
+- Flash Distance!<br>
+<br>
+V0.7.0 : G Update.<br>
+- G-Power!<br>
+- Gamma+!<br>
+<br>
+V0.7.1.a : Generators Update Part 1.<br>
+- Generators!<br>
+- Generator Power!<br>
+- Generator Points!<br>
+<br>
+V0.7.1.b : Generators Update Part 2.<br>
+- Generator Sacrifice!<br>
+- Generator Rebuild!<br>
+- Generator Converts!<br>
+<br>
+V0.7.2 : Gild Update.<br>
