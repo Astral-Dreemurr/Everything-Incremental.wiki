@@ -133,3 +133,82 @@ V0.7.1.b : Generators Update Part 2.<br>
 - Generator Converts!<br>
 <br>
 V0.7.2 : Gild Update.<br>
+- Dice Guilding!<br>
+- Card Guilding!<br>
+<br>
+V0.7.3 : Gear Update.<br>
+- Gears!<br>
+- Machines!<br>
+- AI!<br>
+- More Automation!<br>
+<br>
+V0.8.0 : H Update.<br>
+- H-Power!<br>
+<br>
+V0.9.0 : I Update.<br>
+- I-Power!<br>
+<br>
+V0.9.1 : Idea Update.<br>
+- Ideas!<br>
+- Innovation!<br>
+- Invention!<br>
+<br>
+V0.10.0 : J Update.<br>
+- J-Power!<br>
+<br>
+V0.10.1 : Juice Update.<br>
+- Juice!<br>
+- Fruit Juice!<br>
+- Mega Juice!<br>
+- Omega Juice!<br>
+<br>
+V0.11.0 : K Update.<br>
+- K-Power!<br>
+<br>
+V0.12.0 : L Update.<br>
+- L-Power!<br>
+<br>
+V0.12.1 : Lemon Update.<br>
+- Lemons!<br>
+- Lemon Trees!<br>
+- Lemon Field!<br>
+- Lemon Juice!<br>
+<br>
+V0.13.0 : M Update.<br>
+- M-Power!<br>
+<br>
+V0.13.1 : Motherboard Update.<br>
+- Mechs!<br>
+- Mech Power!<br>
+<br>
+V0.13.2.a : Mergeable Update.<br>
+- Mergeables!<br>
+- Mergeable Field!<br>
+- Merge Points!<br>
+<br>
+V0.13.2.b : Mergeable Update Part 2.<br>
+- Mergeable Levelings!<br>
+- Mergeable Perks!<br>
+- VIP MERGEABLE POINTS!<br>
+<br>
+V0.13.2.c : Mergeable Update Part 3.<br>
+- Mergant Reset!<br>
+- Mergants!<br>
+- Mergant Points!<br>
+- Mergeable Guilding!<br>
+<br>
+V0.13.2.d : Mergeable Update Part 4.<br>
+- Mergant Tiers!<br>
+- Mergeable Tiers!<br>
+- Merge Rewind!<br>
+- M-Rewind Points!<br>
+<br>
+V0.13.2.e : Mergeable Update FINALE.<br>
+- The MERGEABLE TREE!<br>
+- Mergeable Chains!<br>
+- MERGE LOOPS!<br>
+<br>
+V0.14.0 : N Update.<br>
+- N-Power!<br>
+<br>
+V0.15.0 : O Update.<br>
