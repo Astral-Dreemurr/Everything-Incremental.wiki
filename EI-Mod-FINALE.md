@@ -212,3 +212,50 @@ V0.14.0 : N Update.<br>
 - N-Power!<br>
 <br>
 V0.15.0 : O Update.<br>
+- O-Power!<br>
+<br>
+V0.15.1 : Overflow Update.<br>
+- Overflow!<br>
+- Overflow Points!<br>
+- Overflow Milestones!<br>
+<br>
+V0.16.0 : P Update.<br>
+- P-Power!<br>
+<br>
+V0.17.0 : Q Update.<br>
+- Q-Power!<br>
+<br>
+V0.17.1.a : Quality Update.<br>
+- Qualities!<br>
+- Quality Rolls!<br>
+- Quality Rebirths!<br>
+<br>
+V0.17.1.b : Quality Update Part 2.<br>
+- Quality Milestones!<br>
+- Quality Quests!<br>
+- Quality Prestige!<br>
+<br>
+V0.17.1.c : Quality Update Part 3.<br>
+- Quality Ascension!<br>
+- Quality Transcension!<br>
+<br>
+V0.17.1.d : Quality Update Part 4.<br>
+- Quality Sacrifice!<br>
+- QS Milestones!<br>
+<br>
+V0.17.1.e : Quality Update Part 5.<br>
+- Quality Reincarnations!<br>
+- QR Milestones!<br>
+<br>
+V0.17.1.f : Quality Update Part 6.<br>
+- Quality Ultra!<br>
+- Quality Mega!<br>
+- Quality Super!<br>
+- Quality Omega!<br>
+<br>
+V0.17.1.g : Quality Update Finale.<br>
+- Quality Enhancement!<br>
+- Quality Warp!<br>
+- Quality Rewind!<br>
+- Quality LOOPS!<br>
+<br>
