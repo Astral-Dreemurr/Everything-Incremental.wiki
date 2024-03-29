@@ -259,3 +259,9 @@ V0.17.1.g : Quality Update Finale.<br>
 - Quality Rewind!<br>
 - Quality LOOPS!<br>
 <br>
+V0.18.0 : R Update.<br>
+- R-Power!<br>
+<br>
+V0.18.1 : Roll Update.<br>
+- Rolls!<br>
+- Rollings!<br>
