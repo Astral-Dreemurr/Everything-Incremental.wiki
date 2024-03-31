@@ -265,3 +265,67 @@ V0.18.0 : R Update.<br>
 V0.18.1 : Roll Update.<br>
 - Rolls!<br>
 - Rollings!<br>
+<br>
+V0.18.2.a : Rarity Update.<br>
+- Rarity!<br>
+- Rarity Rolls!<br>
+- Rarity Rebirths!<br>
+<br>
+V0.18.2.b : Rarity Update Part 2.<br>
+- Rarity Milestones!<br>
+- Rarity Quests!<br>
+- Rarity Prestige!<br>
+<br>
+V0.18.2.c : Rarity Update Part 3.<br>
+- Rarity Ascensions!<br>
+- Rarity Transcensions!<br>
+<br>
+V0.18.2.d : Rarity Update Part 4.<br>
+- Rarity Sacrifice!<br>
+- RS Milestones!<br>
+<br>
+V0.18.2.e : Rarity Update Part 5.<br>
+- Rarity Reincarnations!<br>
+- RR Milestones!<br>
+<br>
+V0.18.2.f : Rarity Update Part 6.<br>
+- Rarity Leveling!<br>
+- Rarity Perks!<br>
+- Rarity EXP!<br>
+<br>
+V0.18.2.g : Rarity Update Part 7.<br>
+- Rarity Ultra!<br>
+- Rarity Mega!<br>
+- Rarity Super!<br>
+- Rarity Omega!<br>
+<br>
+V0.18.2.h : Rarity Update Part 8.<br>
+- Rarity Enhancement!<br>
+- Rarity AWP!<br>
+<br>
+V0.18.2.i : Rarity Update Finale.<br>
+- Rarity Warp!<br>
+- Rarity Rewind!<br>
+- Rarity LOOPS!<br>
+<br>
+V0.19.0 : S Update.<br>
+- S Power!<br>
+<br>
+V0.19.1 : Solarity Update.<br>
+- Solarity!<br>
+- The SUN!<br>
+- Solar Power!<br>
+<br>
+V0.19.2 : Singularity Update.<br>
+- Singularity!<br>
+<br>
+V0.20.0 : T Update.<br>
+- T-Power!<br>
+<br>
+V0.20.1 : Time Update.<br>
+- Time!<br>
+- Time Warp!<br>
+- Time Boosts!<br>
+<br>
+V0.21.0 : U Update.<br>
+- U-Power!<br>
