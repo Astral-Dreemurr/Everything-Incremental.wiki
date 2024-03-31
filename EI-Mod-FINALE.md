@@ -329,3 +329,6 @@ V0.20.1 : Time Update.<br>
 <br>
 V0.21.0 : U Update.<br>
 - U-Power!<br>
+<br>
+V0.22.0 : V Update.<br>
+- V-Power!
